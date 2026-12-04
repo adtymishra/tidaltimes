@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TidalTimes — independent coverage of global shipping, ports, offshore and the maritime industry.">
+  <title>TidalTimes | Global Maritime News</title>
+  <link rel="icon" type="image/jpeg" href="images/fevicon.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="topline"><div class="container topline-inner"><span>THE GLOBAL MARITIME NEWSROOM</span><span id="today"></span></div></div>
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="brand" href="/" aria-label="TidalTimes home"><img src="images/logo.jpg" alt="Tidal Times logo" height="90">
+      <div class="header-actions"><a class="newsletter-link" href="#newsletter">Get the Daily Briefing</a><button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button></div>
+    </div>
+    <nav class="nav-wrap" id="mainNav"><div class="container nav-inner">
+      <a class="nav-link active" href="/">Home</a>
+      <a class="nav-link" href="#latest" data-category="Shipping">Shipping</a>
+      <a class="nav-link" href="#latest" data-category="Offshore">Offshore</a>
+      <a class="nav-link" href="#latest" data-category="Ports">Ports</a>
+      <a class="nav-link" href="#latest" data-category="Cruise">Cruise</a>
+      <a class="nav-link" href="#latest" data-category="Shipbuilding">Shipbuilding</a>
+      <a class="nav-link" href="#latest" data-category="Technology">Technology</a>
+      <a class="nav-link" href="#latest" data-category="Environment">Environment</a>
+      <a class="nav-link" href="#latest" data-category="Business">Business</a>
+    </div></nav>
+  </header>
+
+  <main class="container">
+    <div class="ad-slot">ADVERTISEMENT <span>YOUR BRAND HERE</span></div>
+    <section class="hero-grid">
+      <div class="hero-main" id="heroStory">
+        <div class="hero-image skeleton"></div><div class="hero-copy"><span class="eyebrow">TOP STORY</span><h1>Global maritime news, insight and analysis.</h1><p>Independent coverage of the people, companies and ideas shaping the future of the oceans.</p></div>
+      </div>
+      <aside class="top-stories"><div class="section-heading"><h2>TOP STORIES</h2><span class="heading-rule"></span></div><div id="topStories" class="top-list"><div class="loading">Loading latest headlines…</div></div></aside>
+    </section>
+
+    <div class="ad-slot ad-wide">ADVERTISEMENT</div>
+    <section class="content-layout" id="latest">
+      <div class="main-column">
+        <div class="section-heading"><div><span class="eyebrow">THE NEWSROOM</span><h2 id="latestTitle">Latest Maritime News</h2></div><a href="#latest" id="clearFilter" class="text-link hidden">View all stories →</a></div>
+        <div id="articleGrid" class="article-grid"><div class="loading">Loading stories…</div></div>
+        <section class="newsletter-panel" id="newsletter">
+          <div><span class="eyebrow light">THE TIDAL TIMES BRIEFING</span><h2>Stay ahead of the tide.</h2><p>Get important maritime headlines and industry insight in your inbox.</p></div>
+          <form id="newsletterForm" class="newsletter-form"><label class="sr-only" for="newsletterEmail">Email address</label><input id="newsletterEmail" type="email" placeholder="Your email address" required maxlength="254"><button type="submit">Subscribe <span>→</span></button><small id="newsletterMessage" aria-live="polite">By subscribing, you agree to receive TidalTimes updates.</small></form>
+        </section>
+      </div>
+      <aside class="sidebar">
+        <div class="sidebar-card"><span class="eyebrow">INDUSTRY FOCUS</span><h3>Inside the maritime world</h3><p>Reporting on shipping, ports, offshore energy, technology and the people moving global trade.</p><a href="#categories" class="text-link">Explore coverage →</a></div>
+        <div class="ad-rectangle">ADVERTISEMENT<br><strong>300 × 250</strong></div>
+        <div class="sidebar-card" id="categories"><span class="eyebrow">EXPLORE</span><h3>Browse by category</h3><div class="category-list">
+          <a href="#latest" data-category="Shipping">Shipping <span>→</span></a><a href="#latest" data-category="Offshore">Offshore <span>→</span></a><a href="#latest" data-category="Ports">Ports <span>→</span></a><a href="#latest" data-category="Cruise">Cruise <span>→</span></a><a href="#latest" data-category="Technology">Technology <span>→</span></a><a href="#latest" data-category="Environment">Environment <span>→</span></a>
+        </div></div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="/"><span class="brand-mark">T</span><span>TIDAL<span class="brand-accent">TIMES</span><small>NEWS • SHIPPING • OCEANS</small></span></a><p>Independent perspectives on the global maritime industry.</p></div><div><h4>Coverage</h4><a href="#latest">Shipping</a><a href="#latest">Ports & Logistics</a><a href="#latest">Offshore</a><a href="#latest">Environment</a></div><div><h4>About TidalTimes</h4><a href="mailto:editor@tidaltimes.example">Contact the newsroom</a><a href="/admin.html">Admin login</a></div></div><div class="container copyright">© <span id="year"></span> TidalTimes. All rights reserved. <span>Independent maritime journalism.</span></div></footer>
+</body>
+</html>
